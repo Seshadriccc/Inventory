@@ -1,0 +1,7 @@
+Django>=5.2,<5.3
+djangorestframework
+djangorestframework-simplejwt
+mysqlclient
+django-cors-headers
+Pillow>=11
+python-dotenv>=1.0,<2
